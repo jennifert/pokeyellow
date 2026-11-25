@@ -16,6 +16,7 @@ Pokémon Soul Yellow is a personal enhancement project based on pret/pokeyellow.
 
 Current priorities, in order. Update this list as work is completed or priorities change.
 Detailed test results are tracked in [the playthrough testing issue](https://github.com/jennifert/pokeyellow/issues/1).
+The [updated project plan](docs/project-plan.md) consolidates chat decisions, implementation status, and the recommended development sequence.
 
 - [ ] Complete the current integration playthrough to Indigo Plateau
 - [ ] Address bugs and balance findings from the playthrough, then verify the fixes
