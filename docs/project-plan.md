@@ -1,6 +1,6 @@
 # Soul Yellow project plan
 
-Updated: October 26, 2026
+Updated: November 27, 2026
 
 ## Scope and evidence
 
@@ -270,6 +270,23 @@ Optional polish: short rotating flavor text. Crystal-style party icons, rescaled
 
 Deferred v2+ Magikarp event: reconsider the Route 4 salesman's unique Water/Dark Gyarados after the type additions, while ordinary Magikarp retain standard Gyarados. Persistent variant representation and acquisition rules need design before implementation. The independent smug Pikachu reaction can ship in v1.
 
+## 12. Late milestone: Soul Yellow companion site
+
+Added November 27, 2026. Follow the reference-site approach discussed in **Modernize Pokémon Platinum Enhancements**, adapted to Soul Yellow's implemented mechanics and original-151 roster. Schedule the site after the main game systems and data have stabilized; its exact relationship to the ROM release date remains open.
+
+- [ ] Build a lightweight, privacy-first, ad-free reference site with interconnected Pokédex, AttackDex, ItemDex, locations/encounters, evolutions, TM/HM, shops, trainers, Gym Leaders, Elite Four, walkthrough, mechanic guides, changes, and changelog pages.
+- [ ] Document each Pokémon's actual Soul Yellow stats, typing, learnsets, evolution, and acquisition methods. Link moves, items, trainers, and locations to their relevant entries.
+- [ ] Include move power, accuracy, PP, effects, type-based damage category, and learning methods; item effects, prices, acquisition locations, progression requirements, and renewability; TM/HM numbers, moves, compatibility, field behavior, and changed locations.
+- [ ] Add search/filtering and a “changes from original Yellow” view, including relocated items and replaced TMs. Every obtainable Pokémon, move, and item should have a documented acquisition or learning method; mark unresolved development values as TBD.
+- [ ] Export and validate structured JSON from this ROM project's source wherever practical, supplemented by Markdown explanations and walkthroughs. Associate published data with a tested game revision/release.
+- [ ] Keep the existing Team Builder as a separate interactive application sharing the same game datasets; retain Soul Yellow deep links using `?game-id=soul-yellow`.
+- [ ] Prefer Eleventy (11ty), with Nunjucks templates, Markdown/JSON, Pico CSS, and vanilla JavaScript for search/filtering. Python export/validation and GitHub Actions build/deployment are proposed supporting tools. This replaces the earlier Astro preference; finalize tooling and hosting when site development begins.
+- [ ] Build the companion site in [jennifert/pokemon-soul-yellow](https://github.com/jennifert/pokemon-soul-yellow), confirmed by the user on November 27, 2026 as the existing, currently blank repository reserved for this site. Reuse a common companion-site foundation across the Pokémon projects while giving Soul Yellow its own theme, banner/art, data, and guides.
+
+Use Serebii-style reference depth and cross-linking as inspiration. Platinum's AbilityDex, BerryDex, breeding, held-item, and game-mode sections apply only where the target game implements those systems; they do not add those systems to Soul Yellow's scope.
+
+**Exit:** the site accurately documents the selected Soul Yellow release, its generated references and cross-links validate, and its shared data agrees with the Team Builder. Keep the original Yellow walkthrough separate as historical reference.
+
 ## Release and work after launch
 
 **v1 release gate:** complete the scoped v1 systems listed above; verify stable core progression through the Champion and one-save 151 access; resolve progression/save/capture blockers; and update documentation. Settle the remaining behavior and scope questions before announcing a date.
@@ -281,11 +298,7 @@ Deferred v2+ Magikarp event: reconsider the Route 4 salesman's unique Water/Dark
 - [ ] Update the README and Soul Yellow walkthrough against the shipped source.
 - [ ] Prepare release notes and a distributable patch with clear base-version requirements.
 
-Companion work can begin alongside development, but should use a stable game-data baseline before launch:
-
-- Soul Yellow companion site: `jennifert/pokemon-soul-yellow`, using Astro plus Markdown/JSON for encounters, learnsets, move changes, relearner/tutor options, events, and walkthrough/reference material. Repository/stack are supplied design decisions, not independently verified setup.
-- Team Builder: Soul Yellow game option with the correct roster, typings, moves, learnsets, and other game-specific data; direct links using `?game-id=soul-yellow`.
-- Keep the historical original Yellow walkthrough separate from Soul Yellow documentation.
+The companion site is the late milestone described above, using stable game data and sharing datasets with the Team Builder. Coordinate its launch with the ROM release once the game's remaining work is clearer; no site launch date has been agreed.
 
 After launch, prioritize reported bugs, save compatibility, balance findings, and synchronized guide/site/Team Builder updates. The deferred v2+ backlog includes the per-move physical/special split, gender selection, special Magikarp/Gyarados, Link Cables, and optional presentation changes. Deferral is not a promise to implement every concept; EXP Candies remain undecided.
 
@@ -327,5 +340,6 @@ Final values for unspecified learnsets, encounter rates, post-game fishing bands
 - **Summarize Soul Yellow chat plans** — `01a1641d-907f-7702-8c1d-5c456bd57918`: interrupted prior consolidation and known historical-access gap.
 - [README](../README.md), [testing issue and comments](https://github.com/jennifert/pokeyellow/issues/1), [Soul Yellow guide](../soul-yellow-walkthrough.md), source files, and local Git history through `bb9af671`.
 - User-supplied **Soul Yellow — Notes Consolidation & Decision Log (v1/v2 Scoped)**, October 26, 2026: resolved release scope, status rules, fishing, encounter/gift targets, trainer proposals, text work, companion stack, and open decisions. Supplied notes resolve earlier tentative choices; implementation claims were checked against the source where identified above.
+- **Modernize Pokémon Platinum Enhancements** — `6b08d9da-6fc0-83ea-ae79-10e7dee563a1`: reviewed the companion-site discussion on November 27, 2026 for interconnected reference databases, item/TM locations, shared exported JSON, and the provisional Eleventy stack. The user's November 27 request applies that approach to Soul Yellow as a late milestone, superseding the earlier Astro preference.
 
 This plan changes documentation only. It does not implement features, update issues, merge branches, or claim fresh emulator verification.
